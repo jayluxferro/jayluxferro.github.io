@@ -1,0 +1,73 @@
+# SPERIXLABS LTD
+
+> SPERIXLABS LTD is a cybersecurity company delivering security assessments, penetration testing, managed security retainers, digital forensics, cybersecurity consultancy, and applied security R&D.
+
+- Legal Entity: SPERIXLABS LTD
+- Jurisdiction & Delivery: Registered in Ghana · Global Remote & On-Site Delivery (GMT / UTC+0)
+- Website: https://sperixlabs.org/
+- Direct Scoping Desk: securityteam@sperixlabs.org
+- Responsible Disclosure: https://sperixlabs.org/.well-known/security.txt
+- Universal OpenPGP Key (Ed25519 / Cv25519): 71CC 8B9A 9B84 3CB5 125C 2F11 CEE3 5F18 DB4C E534 (https://sperixlabs.org/pgp-key.asc)
+- Hybrid Post-Quantum PGP Key (GnuPG 2.5+ · ML-KEM-768 / ky768_bp256): B69A 17C8 1E74 1889 3DD3 547D DB82 4AC7 869A 6CFC (https://sperixlabs.org/pgp-key-pq.asc)
+
+## Registered Scope
+
+Provision of cybersecurity services, including security assessments, penetration testing, managed security services, digital forensics and consultancy, and related information technology services.
+
+## Commercial Services (https://sperixlabs.org/services/)
+
+- **SVC-01 · Security Assessments** (Fixed-Scope Milestone): Code-level, architectural, and cloud posture evaluations aligned with OWASP ASVS/MASVS — tracing concrete failure paths across authentication, APIs, and infrastructure.
+- **SVC-02 · Penetration Testing** (Time-Boxed Engagement): Manual adversary-simulated testing across web, mobile (iOS, Android, Flutter), APIs, networks, wireless, and embedded protocols (PTES / OWASP MASVS / NIST SP 800-115).
+- **SVC-03 · Managed Security Services** (Ongoing Engineering Retainer): Continuous security engineering retainers: perimeter and reverse-proxy hardening, exposure monitoring, release-gate reviews, and vulnerability triage complementing your internal team or SOC.
+- **SVC-04 · Digital Forensics** (Targeted Investigation): Malware reverse engineering, hardware-isolated detonation, and post-incident host, mobile, and log forensics with cryptographic hash-verified chain-of-custody.
+- **SVC-05 · Cybersecurity Consultancy** (Advisory / Retainer): Threat modeling, secure architecture advisory, technical ISO/IEC 27001 readiness preparation, and enterprise AI/LLM deployment security reviews.
+- **SVC-06 · IT & Security Engineering** (Engineering Build): Custom defensive proxies, hardware-isolated analysis pipelines, secure protocols, and hands-on engineering workshops.
+
+
+## Sectors Served
+
+
+
+## Assurance, Privacy & International Contracting
+
+- **Zero-Cloud-LLM Guarantee**: No client source code, binaries, HTTP traffic, logs, or findings are ever transmitted to external cloud LLM APIs without explicit written client authorization. Analysis runs strictly on local, isolated infrastructure.
+- **Zero-Data-Export Option**: For UK, EU, US, and regulated banking clients with strict data-residency or GDPR requirements, all testing and code review can execute exclusively inside client-hosted VDI or bastion jump hosts so artifacts never leave your region.
+- **Confidentiality & RoE**: Mutual NDA signed prior to technical scoping; written Rules of Engagement defining authorized targets, maintenance windows, rate limits, and emergency escalation channels.
+- **Standards & Execution**: Manual testing aligned to OWASP ASVS/MASVS, PTES, NIST SP 800-115, and MITRE ATT&CK. Principal-led execution with zero unauthorized subcontracting and verifiable post-engagement artifact destruction.
+- **Cross-Border Contracting**: Multi-currency invoicing (USD, GBP, EUR, GHS), corporate PO / SWIFT wire, W-8BEN-E for US entities, client-paper MSA/DPA with EU SCCs or UK IDTA, and Ghana corporate onboarding documents provided during procurement.
+
+
+## Regulatory & Standards Alignment
+
+- **Bank of Ghana Cyber & InfoSec Directive (CISD)** (Ghana & West Africa): Periodic vulnerability assessments, mobile/e-banking application testing, forensic readiness, and executive board reporting.
+- **Ghana Cybersecurity Act (Act 1038) & Data Protection Act (Act 843)** (Ghana): Technical security assessments, access-control verification, breach root-cause forensics, and data-protection engineering controls.
+- **PCI-DSS v4.0 (Req. 6 & 11)** (Global Payments): Manual external/internal penetration testing, segmentation checks, code-level remediation guidance, and verified retest documentation.
+- **ISO/IEC 27001:2022 & EU DORA / NIS2** (UK / EU / Global): Technical vulnerability assessment, threat-led testing evidence, architecture threat modeling, and control readiness ahead of accredited audits.
+- **OWASP ASVS, MASVS & LLM Top 10** (Application & AI): Verification baselines for web/API authorization, Android/iOS/Flutter mobile security, and enterprise LLM/agentic boundary controls.
+
+
+## Selected Public Technical Audits & Research Cases (https://sperixlabs.org/case-studies/)
+
+- **CS-01 · Implementation & Authentication Audit of a Commercial Bank's Mobile Application** (Banking & FinTech · Security Assessments): Published a formal SPERIXLABS technical security audit report detailing reproducible implementation flaws and concrete engineering mitigations.
+- **CS-02 · Unauthorized Account Access Analysis on a High-Scale Streaming Platform** (Media & Consumer Platforms · Penetration Testing): Demonstrated an unauthorized account access path with reproducible proof and published an archived technical audit report detailing the flaw and remediation design.
+- **CS-03 · Binary Reverse Engineering & API Security Across Telecom and National Digital Systems** (Telecommunications & Public Infrastructure · Penetration Testing): Exposed systemic reliance on client-side obscurity, documented server-side authorization hardening measures, and published reproducible technical analyses.
+- **CS-04 · Deobfuscating Recruitment-Lure Malware & Hardware-Isolated Detonation Engineering** (Malware Analysis & Forensics · Digital Forensics): Delivered complete payload execution mechanics, decoded IOCs, and an open-source hardware-isolated detonation platform with CLI, HTTP API, and MCP interfaces.
+- **CS-05 · Auditing Outbound Telemetry Surfaces & Building Privacy Controls for Enterprise AI Workflows** (AI, SaaS & Developer Infrastructure · Cybersecurity Consultancy): Published an empirical threat model of LLM CLI telemetry surfaces alongside open-source defensive controls (llm-redactor, manifold) and peer-reviewed cybersecurity LLM research (Elsevier Array, 2026).
+- **CS-06 · Undocumented BLE Hardware Protocol Recovery Without Dedicated RF Sniffers** (Hardware, IoT & Embedded Systems · IT & Security Engineering): Recovered the complete wire protocol and safety-bounded control state machine, demonstrating low-level embedded reverse-engineering capability.
+
+
+## R&D Division (https://sperixlabs.org/rd/)
+
+SPERIXLABS R&D is the internal research and development division of SPERIXLABS LTD. We investigate emerging attack surfaces before they reach production incident queues, publish peer-reviewed research, and release open-source security tools that directly strengthen our commercial engagements.
+
+- **RD-01 · AI, LLM & Agentic Systems Security**: Measuring and hardening the security boundaries of modern AI systems — from on-device ML pipelines and cloud LLM data-leakage surfaces to autonomous coding-agent containment and benchmark saturation.
+- **RD-02 · Reverse Engineering, Mobile & Hardware Protocols**: Advancing manual and AI-assisted binary analysis, mobile application instrumentation, malware deobfuscation, hardware-isolated detonation sandboxes, and wireless protocol reverse engineering.
+- **RD-03 · IoT, SDN & Next-Generation Networks**: Designing lightweight, host- and network-level defenses for constrained IoT devices, software-defined networks, UAV communications, and resilient 5G/Beyond-5G architectures.
+- **RD-04 · Applied Cryptography, Blockchain & Post-Quantum Integrity**: Building crypto-agile, post-quantum-ready integrity and authentication protocols tailored for Industrial IoT, constrained edge nodes, and distributed-ledger networks.
+- **RD-05 · Quantum Computing & QPU Security**: Investigating physical-layer and protocol-layer security threats in quantum hardware and quantum communications — from multitenant QPU side-channels to QKD intrusion detection.
+
+
+- Publications Bibliography (49 publications & audits): https://sperixlabs.org/publication/
+- Open-Source Security Tooling: https://sperixlabs.org/api/
+- Technical Writing Archive: https://sperixlabs.org/posts/
+- Scoping Desk: https://sperixlabs.org/contact/

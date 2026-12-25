@@ -1,0 +1,6 @@
+Contact: mailto:securityteam@sperixlabs.org
+Encryption: https://sperixlabs.org/pgp-key.asc
+Expires: 2027-12-20T23:59:59.000Z
+Preferred-Languages: en
+Canonical: https://sperixlabs.org/.well-known/security.txt
+Policy: https://sperixlabs.org/contact/#responsible-disclosure
