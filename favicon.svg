@@ -1,5 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" rx="4" fill="#141513"/>
-  <path fill="#F4F2EC" d="M12 12 H36 V20 H20 V28 H52 V52 H28 V44 H44 V36 H12 Z"/>
-  <rect x="44" y="12" width="8" height="8" fill="#DC6A56"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="SPERIXLABS Favicon">
+  <title>SPERIXLABS — Concept B Forensic Aperture Favicon</title>
+  <style>
+    .spx-caliper { fill: #141513; }
+    .spx-core { fill: #96291A; }
+    @media (prefers-color-scheme: dark) {
+      .spx-caliper { fill: #F4F2EC; }
+      .spx-core { fill: #E27560; }
+    }
+    @media print {
+      .spx-caliper { fill: #141513; }
+      .spx-core { fill: #96291A; }
+    }
+  </style>
+  <path class="spx-caliper" d="M4 4 H40 V16 H32 L16 32 V40 H4 Z"/>
+  <path class="spx-caliper" d="M60 60 H24 V48 H32 L48 32 V24 H60 Z"/>
+  <path class="spx-core" d="M32 24 L40 32 L32 40 L24 32 Z"/>
 </svg>

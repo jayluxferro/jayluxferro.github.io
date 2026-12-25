@@ -2,13 +2,14 @@
 
 > SPERIXLABS LTD is a cybersecurity company delivering security assessments, penetration testing, managed security retainers, digital forensics, cybersecurity consultancy, and applied security R&D.
 
-- Legal Entity: SPERIXLABS LTD
+- Legal Entity: SPERIXLABS LTD (Private Company Limited by Shares · Ghana Companies Act, 2019 (Act 992))
+- Practice Lead: Principal-led specialist security engineering practice founded and led by Jay Lux Ferro (zero undisclosed subcontracting)
 - Jurisdiction & Delivery: Registered in Ghana · Global Remote & On-Site Delivery (GMT / UTC+0)
 - Website: https://sperixlabs.org/
 - Direct Scoping Desk: securityteam@sperixlabs.org
 - Responsible Disclosure: https://sperixlabs.org/.well-known/security.txt
-- Universal OpenPGP Key (Ed25519 / Cv25519): 71CC 8B9A 9B84 3CB5 125C 2F11 CEE3 5F18 DB4C E534 (https://sperixlabs.org/pgp-key.asc)
-- Hybrid Post-Quantum PGP Key (GnuPG 2.5+ · ML-KEM-768 / ky768_bp256): B69A 17C8 1E74 1889 3DD3 547D DB82 4AC7 869A 6CFC (https://sperixlabs.org/pgp-key-pq.asc)
+- Primary / Recommended OpenPGP Key (Ed25519 / Cv25519): 71CC 8B9A 9B84 3CB5 125C 2F11 CEE3 5F18 DB4C E534 (https://sperixlabs.org/pgp-key.asc)
+- Optional Hybrid Post-Quantum PGP Key (GnuPG 2.5+ · ML-KEM-768 / ky768_bp256): B69A 17C8 1E74 1889 3DD3 547D DB82 4AC7 869A 6CFC (https://sperixlabs.org/pgp-key-pq.asc)
 
 ## Registered Scope
 
@@ -18,7 +19,7 @@ Provision of cybersecurity services, including security assessments, penetration
 
 - **SVC-01 · Security Assessments** (Fixed-Scope Milestone): Code-level, architectural, and cloud posture evaluations aligned with OWASP ASVS/MASVS — tracing concrete failure paths across authentication, APIs, and infrastructure.
 - **SVC-02 · Penetration Testing** (Time-Boxed Engagement): Manual adversary-simulated testing across web, mobile (iOS, Android, Flutter), APIs, networks, wireless, and embedded protocols (PTES / OWASP MASVS / NIST SP 800-115).
-- **SVC-03 · Managed Security Services** (Ongoing Engineering Retainer): Continuous security engineering retainers: perimeter and reverse-proxy hardening, exposure monitoring, release-gate reviews, and vulnerability triage complementing your internal team or SOC.
+- **SVC-03 · Managed Security Services** (Ongoing Engineering Retainer): Business-hours security engineering retainers: perimeter and reverse-proxy hardening, exposure checks, release-gate PR reviews, and vulnerability triage complementing your internal team or 24/7 SOC.
 - **SVC-04 · Digital Forensics** (Targeted Investigation): Malware reverse engineering, hardware-isolated detonation, and post-incident host, mobile, and log forensics with cryptographic hash-verified chain-of-custody.
 - **SVC-05 · Cybersecurity Consultancy** (Advisory / Retainer): Threat modeling, secure architecture advisory, technical ISO/IEC 27001 readiness preparation, and enterprise AI/LLM deployment security reviews.
 - **SVC-06 · IT & Security Engineering** (Engineering Build): Custom defensive proxies, hardware-isolated analysis pipelines, secure protocols, and hands-on engineering workshops.
@@ -26,34 +27,40 @@ Provision of cybersecurity services, including security assessments, penetration
 
 ## Sectors Served
 
+- **Banking & FinTech**: Retail and mobile banking clients, payment APIs, authentication and transaction-authorization flows, and technical assurance supporting Bank of Ghana CISD and PCI-DSS v4.0 obligations.
+- **Telecommunications & Digital Infrastructure**: Subscriber mobile platforms, core API protocols, VPN and perimeter hardening, wireless/5G security architecture, and critical national digital services.
+- **SaaS & Enterprise AI Engineering**: Multi-tenant web and cloud architectures, microservices, pre-release PR security gates, LLM/RAG data-leakage evaluations, and MCP agent tool-boundary controls.
+- **Consumer & Media Platforms**: High-scale web and mobile account security, OTP/PIN and session integrity, reverse-proxy/WAF hardening, and anti-enumeration controls.
+- **Hardware & Connected Devices**: IoT gateways, embedded routers, BLE/WiFi wireless protocols, mobile companion apps, and proprietary binary firmware reverse engineering.
 
 
-## Assurance, Privacy & International Contracting
+## Assurance, Internal Controls, KYB & International Contracting
 
 - **Zero-Cloud-LLM Guarantee**: No client source code, binaries, HTTP traffic, logs, or findings are ever transmitted to external cloud LLM APIs without explicit written client authorization. Analysis runs strictly on local, isolated infrastructure.
 - **Zero-Data-Export Option**: For UK, EU, US, and regulated banking clients with strict data-residency or GDPR requirements, all testing and code review can execute exclusively inside client-hosted VDI or bastion jump hosts so artifacts never leave your region.
-- **Confidentiality & RoE**: Mutual NDA signed prior to technical scoping; written Rules of Engagement defining authorized targets, maintenance windows, rate limits, and emergency escalation channels.
-- **Standards & Execution**: Manual testing aligned to OWASP ASVS/MASVS, PTES, NIST SP 800-115, and MITRE ATT&CK. Principal-led execution with zero unauthorized subcontracting and verifiable post-engagement artifact destruction.
-- **Cross-Border Contracting**: Multi-currency invoicing (USD, GBP, EUR, GHS), corporate PO / SWIFT wire, W-8BEN-E for US entities, client-paper MSA/DPA with EU SCCs or UK IDTA, and Ghana corporate onboarding documents provided during procurement.
+- **Internal Security Controls & Vetting**: Full-disk encryption (FileVault/LUKS) on all engineering workstations, hardware-backed MFA and OpenPGP/SSH keys, per-client isolated VMs/containers, background-vetted principal and specialist engineers, and zero unauthorized subprocessors (any specialist collaborator is disclosed in writing prior to SOW signature). SPERIXLABS LTD is not currently ISO 27001-certified or SOC 2 Type II-attested; vendor security questionnaires (SIG Lite / CAIQ) and technical control evidence are completed directly during onboarding.
+- **Artifact Retention & Destruction SLA**: Client source code, binaries, traffic captures, and raw logs are stored exclusively in encrypted per-engagement workspaces for the active engagement and retest window, and cryptographically wiped within 30 calendar days of final sign-off (or within 5 business days upon written client deletion request), with a signed Certificate of Destruction available on request.
+- **Confidentiality, RoE & Practice Capacity**: Mutual NDA signed prior to technical scoping; written Rules of Engagement defining authorized targets, maintenance windows, rate limits, and emergency escalation channels. Principal-led boutique practice with bounded concurrent engagements — every review is executed directly by senior researchers with zero undisclosed subcontracting.
+- **Corporate KYB, Contracting & Liability**: Registered in Ghana under the Companies Act, 2019 (Act 992). Pre-NDA counterparty identification — Ghana ORC Registration Number, Registered Business Office address, and statutory signatory details — is provided immediately on initial email inquiry (no NDA required) so legal teams can draft NDAs and complete pre-NDA sanctions/registry screening. Upon mutual NDA, we issue the full KYB onboarding pack (certified ORC Certificate of Incorporation and Company Profile listing statutory directors, GRA TIN, W-8BEN-E for US entities, and bank confirmation letter). Multi-currency invoicing (USD, GBP, EUR, GHS), corporate PO / SWIFT wire, and client-paper MSA/DPA (EU SCCs / UK IDTA). Insurance posture: SPERIXLABS LTD does not currently carry a standing blanket global E&O/Cyber policy; engagement-specific Professional Indemnity (E&O) and Cyber Liability coverage is bound per-engagement and evidenced via Certificate of Insurance prior to kickoff where required by the MSA/SOW, alongside negotiated contractual liability caps.
 
 
 ## Regulatory & Standards Alignment
 
-- **Bank of Ghana Cyber & InfoSec Directive (CISD)** (Ghana & West Africa): Periodic vulnerability assessments, mobile/e-banking application testing, forensic readiness, and executive board reporting.
+- **Bank of Ghana Cyber & InfoSec Directive (CISD)** (Ghana & West Africa): Independent technical vulnerability assessments, mobile/e-banking application testing, forensic support, and executive risk reporting supporting regulated institutions' CISD obligations.
 - **Ghana Cybersecurity Act (Act 1038) & Data Protection Act (Act 843)** (Ghana): Technical security assessments, access-control verification, breach root-cause forensics, and data-protection engineering controls.
-- **PCI-DSS v4.0 (Req. 6 & 11)** (Global Payments): Manual external/internal penetration testing, segmentation checks, code-level remediation guidance, and verified retest documentation.
-- **ISO/IEC 27001:2022 & EU DORA / NIS2** (UK / EU / Global): Technical vulnerability assessment, threat-led testing evidence, architecture threat modeling, and control readiness ahead of accredited audits.
+- **PCI-DSS v4.0 (Req. 6 & 11)** (Global Payments): Manual external/internal penetration testing, segmentation checks, code-level remediation guidance, and verified retest documentation. Scope boundary: SPERIXLABS LTD is not a PCI QSA or Approved Scanning Vendor (ASV) and does not issue formal ROC/AOC certifications.
+- **ISO/IEC 27001:2022 & EU DORA / NIS2** (UK / EU / Global): Technical vulnerability assessment, threat-informed adversarial testing evidence, architecture threat modeling, and control readiness ahead of accredited audits. Scope boundary: SPERIXLABS LTD is not an accredited ISO 27001 certification body or EU-accredited TIBER-EU/DORA TLPT authority.
 - **OWASP ASVS, MASVS & LLM Top 10** (Application & AI): Verification baselines for web/API authorization, Android/iOS/Flutter mobile security, and enterprise LLM/agentic boundary controls.
 
 
-## Selected Public Technical Audits & Research Cases (https://sperixlabs.org/case-studies/)
+## Public Technical Studies & Applied R&D Cases (https://sperixlabs.org/case-studies/)
 
-- **CS-01 · Implementation & Authentication Audit of a Commercial Bank's Mobile Application** (Banking & FinTech · Security Assessments): Published a formal SPERIXLABS technical security audit report detailing reproducible implementation flaws and concrete engineering mitigations.
-- **CS-02 · Unauthorized Account Access Analysis on a High-Scale Streaming Platform** (Media & Consumer Platforms · Penetration Testing): Demonstrated an unauthorized account access path with reproducible proof and published an archived technical audit report detailing the flaw and remediation design.
-- **CS-03 · Binary Reverse Engineering & API Security Across Telecom and National Digital Systems** (Telecommunications & Public Infrastructure · Penetration Testing): Exposed systemic reliance on client-side obscurity, documented server-side authorization hardening measures, and published reproducible technical analyses.
-- **CS-04 · Deobfuscating Recruitment-Lure Malware & Hardware-Isolated Detonation Engineering** (Malware Analysis & Forensics · Digital Forensics): Delivered complete payload execution mechanics, decoded IOCs, and an open-source hardware-isolated detonation platform with CLI, HTTP API, and MCP interfaces.
-- **CS-05 · Auditing Outbound Telemetry Surfaces & Building Privacy Controls for Enterprise AI Workflows** (AI, SaaS & Developer Infrastructure · Cybersecurity Consultancy): Published an empirical threat model of LLM CLI telemetry surfaces alongside open-source defensive controls (llm-redactor, manifold) and peer-reviewed cybersecurity LLM research (Elsevier Array, 2026).
-- **CS-06 · Undocumented BLE Hardware Protocol Recovery Without Dedicated RF Sniffers** (Hardware, IoT & Embedded Systems · IT & Security Engineering): Recovered the complete wire protocol and safety-bounded control state machine, demonstrating low-level embedded reverse-engineering capability.
+- **CS-01 · Implementation & Authentication Analysis of a Cross-Platform Mobile Banking Client** [Independent Public Security Research (Pre-Incorporation Lab Study, 2021)] (Banking & FinTech · Security Assessments): Published an archived SPERIXLABS technical research report detailing reproducible client-side trust failure classes and engineering mitigation patterns for cross-platform banking applications.
+- **CS-02 · Account Enumeration & PIN Rate-Limit Analysis on a Consumer Streaming Platform** [Independent Public Security Research (Pre-Incorporation Lab Study, 2020)] (Media & Consumer Platforms · Penetration Testing): Published an archived technical research report demonstrating the authentication oracle and 4-digit PIN exhaustion risk alongside proposed server-side rate-limiting, lockout, and generic error-response mitigations.
+- **CS-03 · Client-Side Obscurity & Protocol Analysis Across Mobile and Digital Addressing Apps** [Independent Public Security Research (Pre-Incorporation Lab Studies, 2020–2022)] (Telecommunications & Public Infrastructure · Penetration Testing): Published reproducible technical analyses illustrating why client-side obscurity fails under static inspection and documenting server-side authorization and cryptographic hardening patterns.
+- **CS-04 · Deobfuscating Recruitment-Lure Malware & Hardware-Isolated Detonation Engineering** [Applied Security R&D & Defensive Engineering (Internal Lab)] (Malware Analysis & Forensics · Digital Forensics): Delivered complete payload execution mechanics, decoded IOCs, and an open-source hardware-isolated detonation platform with CLI, HTTP API, and MCP interfaces.
+- **CS-05 · Auditing Outbound Telemetry Surfaces & Building Privacy Controls for Enterprise AI Workflows** [Applied Security R&D & Defensive Engineering (Internal Lab)] (AI, SaaS & Developer Infrastructure · Cybersecurity Consultancy): Published an empirical threat model of LLM CLI telemetry surfaces alongside open-source defensive controls (llm-redactor, manifold) and peer-reviewed cybersecurity LLM research (Elsevier Array, 2026).
+- **CS-06 · Undocumented BLE Hardware Protocol Recovery Without Dedicated RF Sniffers** [Applied Security R&D & Hardware Engineering (Personally Owned Hardware)] (Hardware, IoT & Embedded Systems · IT & Security Engineering): Recovered the complete wire protocol and safety-bounded control state machine, demonstrating low-level embedded reverse-engineering capability.
 
 
 ## R&D Division (https://sperixlabs.org/rd/)
@@ -67,7 +74,7 @@ SPERIXLABS R&D is the internal research and development division of SPERIXLABS L
 - **RD-05 · Quantum Computing & QPU Security**: Investigating physical-layer and protocol-layer security threats in quantum hardware and quantum communications — from multitenant QPU side-channels to QKD intrusion detection.
 
 
-- Publications Bibliography (49 publications & audits): https://sperixlabs.org/publication/
+- Publications Bibliography (45 peer-reviewed academic publications & 4 independent pre-incorporation technical security reports by SPERIXLABS principals and academic collaborators; 49 indexed works): https://sperixlabs.org/publication/
 - Open-Source Security Tooling: https://sperixlabs.org/api/
 - Technical Writing Archive: https://sperixlabs.org/posts/
 - Scoping Desk: https://sperixlabs.org/contact/

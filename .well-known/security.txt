@@ -1,6 +1,14 @@
+# SPERIXLABS LTD — Coordinated Vulnerability Disclosure & Cryptographic Verification
+# Universal OpenPGP (Ed25519/Cv25519, exp 2028-12-24): 71CC 8B9A 9B84 3CB5 125C 2F11 CEE3 5F18 DB4C E534
+# Hybrid Post-Quantum (GnuPG 2.5+ ML-KEM-768 / ky768_bp256, exp 2028-12-24): B69A 17C8 1E74 1889 3DD3 547D DB82 4AC7 869A 6CFC
+# Independent Out-of-Band Key Verification:
+#   - Executed countersigned MSA/SOW Schedule or live kickoff fingerprint confirmation
+#   - Independent keyserver: hkps://keys.openpgp.org (search 71CC8B9A9B843CB5125C2F11CEE35F18DB4CE534)
+#   - Web Key Directory (WKD) for securityteam@sperixlabs.org
 Contact: mailto:securityteam@sperixlabs.org
-Encryption: https://sperixlabs.org/pgp-key.asc
+Contact: https://sperixlabs.org/contact/
 Expires: 2027-12-20T23:59:59.000Z
+Encryption: https://sperixlabs.org/pgp-key.asc
 Preferred-Languages: en
 Canonical: https://sperixlabs.org/.well-known/security.txt
 Policy: https://sperixlabs.org/contact/#responsible-disclosure
