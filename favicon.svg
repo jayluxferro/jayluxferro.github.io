@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="SPERIXLABS Favicon">
   <title>SPERIXLABS — Concept B Forensic Aperture Favicon</title>
   <style>
-    .spx-caliper { fill: #141513; }
-    .spx-core { fill: #96291A; }
+    .spx-caliper { fill: #0F141A; }
+    .spx-core { fill: #163D5E; }
     @media (prefers-color-scheme: dark) {
-      .spx-caliper { fill: #F4F2EC; }
-      .spx-core { fill: #E27560; }
+      .spx-caliper { fill: #F4F6F8; }
+      .spx-core { fill: #7EB6E6; }
     }
     @media print {
-      .spx-caliper { fill: #141513; }
-      .spx-core { fill: #96291A; }
+      .spx-caliper { fill: #0F141A; }
+      .spx-core { fill: #163D5E; }
     }
   </style>
   <path class="spx-caliper" d="M4 4 H40 V16 H32 L16 32 V40 H4 Z"/>

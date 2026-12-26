@@ -11,7 +11,7 @@
 - Direct Scoping Desk: security@sperixlabs.org
 - Responsible Disclosure: https://sperixlabs.org/.well-known/security.txt
 - Primary / Recommended OpenPGP Key (Ed25519 / Cv25519): A252 74A2 80F8 C15E DA7E E318 86CD 5B43 77C1 6648 (https://sperixlabs.org/pgp-key.asc)
-- Optional Hybrid Post-Quantum PGP Key (GnuPG 2.5+ · ML-KEM-768 / ky768_bp256): E433 E2BF 366C 41A2 68AB FB5B DFEF FA42 D519 B016 (https://sperixlabs.org/pgp-key-pq.asc)
+- Optional Hybrid Post-Quantum PGP Key (GnuPG 2.5+ (ML-KEM-768 / ky768_bp256)): E433 E2BF 366C 41A2 68AB FB5B DFEF FA42 D519 B016 (https://sperixlabs.org/pgp-key-pq.asc)
 
 ## Registered Scope
 

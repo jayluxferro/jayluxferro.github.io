@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none" role="img" aria-label="SPERIXLABS Forensic Aperture Mark">
   <title>SPERIXLABS — Concept B: Forensic Aperture / Orthogonal Caliper &amp; Rhombic Core (Light Plate)</title>
   <desc>Static light-plate master on exact 4-unit integer grid (4, 16, 24, 32, 40, 48, 60). For dark plates use sperixlabs-mark-dark.svg; for 1-color black stamp/emboss use sperixlabs-mark-mono.svg.</desc>
-  <path fill="#141513" d="M4 4 H40 V16 H32 L16 32 V40 H4 Z"/>
-  <path fill="#141513" d="M60 60 H24 V48 H32 L48 32 V24 H60 Z"/>
-  <path fill="#96291A" d="M32 24 L40 32 L32 40 L24 32 Z"/>
+  <path fill="#0F141A" d="M4 4 H40 V16 H32 L16 32 V40 H4 Z"/>
+  <path fill="#0F141A" d="M60 60 H24 V48 H32 L48 32 V24 H60 Z"/>
+  <path fill="#163D5E" d="M32 24 L40 32 L32 40 L24 32 Z"/>
 </svg>

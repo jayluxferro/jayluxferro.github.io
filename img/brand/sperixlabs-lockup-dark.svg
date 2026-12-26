@@ -2,11 +2,11 @@
   <title>SPERIXLABS — Primary Graphical Lockup (Dark Plate)</title>
   <desc>Explicit dark-plate master for Sumi Carbon (#141513) surfaces with @media print light-ink reset. Optically kerned Inter Bold (34px) master wordmark paired with Concept B mark (exact 8.00u margins, viewBox 0 0 340.41 72).</desc>
   <style>
-    .spx-ink { fill: #F4F2EC; }
-    .spx-core { fill: #E27560; }
+    .spx-ink { fill: #F4F6F8; }
+    .spx-core { fill: #7EB6E6; }
     @media print {
-      .spx-ink { fill: #141513; }
-      .spx-core { fill: #96291A; }
+      .spx-ink { fill: #0F141A; }
+      .spx-core { fill: #163D5E; }
     }
   </style>
   <path class="spx-ink" d="M8 8 H44 V20 H36 L20 36 V44 H8 Z"/>
