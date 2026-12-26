@@ -6,6 +6,8 @@
 - Practice Lead: Principal-led specialist security engineering practice founded and led by Jay Lux Ferro (zero undisclosed subcontracting)
 - Jurisdiction & Delivery: Registered in Ghana · Global Remote & On-Site Delivery (GMT / UTC+0)
 - Website: https://sperixlabs.org/
+- Trust & Vendor Readiness Center: https://sperixlabs.org/trust/
+- Redacted Sample Penetration Test Report (PDF): https://sperixlabs.org/downloads/sperixlabs-sample-pentest-report.pdf
 - Direct Scoping Desk: security@sperixlabs.org
 - Responsible Disclosure: https://sperixlabs.org/.well-known/security.txt
 - Primary / Recommended OpenPGP Key (Ed25519 / Cv25519): A252 74A2 80F8 C15E DA7E E318 86CD 5B43 77C1 6648 (https://sperixlabs.org/pgp-key.asc)
