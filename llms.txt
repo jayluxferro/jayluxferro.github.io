@@ -2,7 +2,7 @@
 
 > SPERIXLABS LTD is a cybersecurity company delivering security assessments, penetration testing, managed security retainers, digital forensics, cybersecurity consultancy, and applied security R&D.
 
-- Legal Entity: SPERIXLABS LTD (Private Company Limited by Shares · Ghana Companies Act, 2019 (Act 992))
+- Legal Entity: SPERIXLABS LTD (Private Company Limited by Shares · Ghana Companies Act, 2019 (Act 992) · Reg. No. CS257001226)
 - Practice Lead: Principal-led specialist security engineering practice founded and led by Jay Lux Ferro (zero undisclosed subcontracting)
 - Jurisdiction & Delivery: Registered in Ghana · Global Remote & On-Site Delivery (GMT / UTC+0)
 - Website: https://sperixlabs.org/
