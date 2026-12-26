@@ -4,8 +4,8 @@
 # Independent Out-of-Band Key Verification:
 #   - Executed countersigned MSA/SOW Schedule or live kickoff fingerprint confirmation
 #   - Independent keyserver: hkps://keys.openpgp.org (search 71CC8B9A9B843CB5125C2F11CEE35F18DB4CE534)
-#   - Web Key Directory (WKD) for securityteam@sperixlabs.org
-Contact: mailto:securityteam@sperixlabs.org
+#   - Web Key Directory (WKD) for security@sperixlabs.org
+Contact: mailto:security@sperixlabs.org
 Contact: https://sperixlabs.org/contact/
 Expires: 2027-12-20T23:59:59.000Z
 Encryption: https://sperixlabs.org/pgp-key.asc
