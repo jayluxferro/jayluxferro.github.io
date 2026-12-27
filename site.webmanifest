@@ -1,16 +1,28 @@
 {
   "name": "SPERIXLABS LTD",
   "short_name": "SPERIXLABS",
-  "description": "Cybersecurity Services & R&D — Security Assessments, Penetration Testing, Managed Security Services, Digital Forensics, and Consultancy.",
+  "description": "Cybersecurity Services & R&D — Security Assessments, Penetration Testing, Managed Security Retainers, Digital Forensics, and Consultancy.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#F4F2EC",
-  "theme_color": "#F4F2EC",
+  "background_color": "#F4F6F8",
+  "theme_color": "#F4F6F8",
   "icons": [
     {
       "src": "/favicon.svg",
       "sizes": "any",
       "type": "image/svg+xml"
+    },
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ]
 }
